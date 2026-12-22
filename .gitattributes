@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary
+*.pck binary
+*.wasm binary
+docs/godot*.js linguist-vendored=true
+docs/atlas.json linguist-generated=true
+# Preserve the original line endings and spacing in third-party notices.
+docs/licenses/** -text -whitespace

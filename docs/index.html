@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#102f31">
+    <meta name="description" content="Guide five districts through six seasons in Bangladesh. Plan projects, move goods and hear local stories in this browser strategy game.">
+    <title>Jonopod · Bangladesh</title>
+    <link rel="icon" href="art/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="ui.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="preload" href="art/map.webp" as="image">
+  </head>
+  <body>
+    <noscript>Jonopod needs JavaScript to run. Enable it in your browser and reload the page.</noscript>
+    <main id="board">
+      <div id="scape">
+        <canvas id="flat" aria-hidden="true"></canvas>
+        <canvas id="godot" aria-hidden="true" tabindex="-1"></canvas>
+        <div id="labels"></div>
+        <div class="shade"></div>
+      </div>
+      <header id="top"></header>
+      <aside id="tools"></aside>
+      <section id="card"></section>
+      <section id="task"></section>
+      <footer></footer>
+      <div id="note" role="status"></div>
+    </main>
+    <dialog id="modal" aria-labelledby="panel-title"></dialog>
+    <input type="file" accept="application/json,.json" id="upload" hidden>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

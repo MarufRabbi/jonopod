@@ -1,0 +1,21 @@
+config_version=5
+
+[application]
+config/name="Jonopod Atlas"
+run/main_scene="res://atlas.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.078, 0.19, 0.19, 1)
+boot_splash/show_image=false
+run/max_fps=20
+
+[display]
+window/size/viewport_width=1366
+window/size/viewport_height=768
+window/stretch/mode="disabled"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=2
+environment/defaults/default_clear_color=Color(0.27, 0.53, 0.54, 1)

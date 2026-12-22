@@ -1,0 +1,23 @@
+# Rebuildable local output
+/dist/
+.godot/
+game/export_credentials.cfg
+docs/godot.html
+docs/godot.png
+node_modules/
+.venv/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+# Editor settings and local credentials
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.zip
+*.bundle

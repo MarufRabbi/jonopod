@@ -1,0 +1,53 @@
+const shapes = {
+  map: 'M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3z M9 2v17 M15 5v17',
+  layers: 'M2 7l10-5 10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5',
+  leaf: 'M20 3C13 6 3 3 3 13a8 8 0 0015 4c3-5 2-11 2-14Z M2 22L15 9 M10 14v-4M9 15h5',
+  heart:
+    'M12 21C8 18 2 14 2 8a5.5 5.5 0 0110-3 5.5 5.5 0 0110 3c0 6-6 10-10 13Z M5 12h4l2-4 2 7 2-3h4',
+  people:
+    'M8 12a4 4 0 1 0 0-8 4 4 0 1 0 0 8 M1 21v-2c0-7 14-7 14 0v2 M15 4a4 4 0 010 8 M17 15q5 0 5 6',
+  road: 'M6 21L9 3m6 0 3 18M12 4v3m0 4v3m0 4v3M2 7v11M22 7v11M2 7q10 12 20 0',
+  lotus:
+    'M12 21C1 20 2 12 2 9q6 0 10 7 4-7 10-7 1 10-10 12ZM8 11q0-5 4-9 4 4 4 9 M3 20l4-1m10 0 4 1',
+  bolt: 'M13 2 4 14h7l-1 8 10-13h-8z',
+  coin: 'M3 6a7 3 0 1 0 14 0 7 3 0 1 0-14 0 M3 6v11c0 3 8 4 12 2 M3 11q4 3 8 2M3 15q3 2 7 2 M17 9V6 M11 16a5.5 5.5 0 1 0 11 0 5.5 5.5 0 1 0-11 0',
+  factory: 'M3 21V10l7-4v5l6-4v5h5v9zM17 12l1-10h3v10M7 16v1m5-1v1m5-1v1',
+  jobs: 'M2 7h20v13H2z M9 7V4h6v3 M2 11l10 3 10-3M12 12v4',
+  risk: 'M5 14C0 13 1 6 6 6c2-6 12-5 12 1 6 0 5 7 1 7M7 17l-1 3m12-3-1 3M13 11l-3 5h4l-3 6',
+  trade: 'M12 3v12M11 4 4 12h7M14 4l6 8h-6zM2 15h20l-4 4H6zM2 22q2-2 5 0 3-2 5 0 2-2 5 0 2-2 5 0',
+  build: 'M3 21V5h5v16M1 21h10M2 6l6-4 14 4v2H2zM3 9l5 5-5 5M18 8v6m-3 0h6v4h-6z',
+  reports: 'M3 20V10h4v10zM10 20V6h4v14zM17 20V2h4v18z',
+  policy: 'M2 8l10-6 10 6zM3 21h18M5 18V11m5 7v-7m4 7v-7m5 7v-7M4 18h16',
+  stories: 'M12 7Q9 3 2 4v15q7-1 10 3 3-4 10-3V4q-7-1-10 3v15 M5 9l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1',
+  gear: 'M9 2h6l.6 2.8 2 .9L20 5l2.5 4-2 2v2l2 2-2.5 4-2.5-.8-2 .9L15 22H9l-.6-2.9-2-.9L4 19l-2.5-4 2-2v-2l-2-2L4 5l2.5.7 2-.9z M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0',
+  language: 'M3 5h12 M9 2v3 M5 8q1 4 8 8M13 6q-2 8-10 11M13 22l4.5-12 4.5 12m-7-4h5',
+  save: 'M3 3h14l4 4v14H3z M7 3v6h9V3 M7 21v-8h10v8',
+  sound: 'M3 9h4l6-5v16l-6-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',
+  mute: 'M3 9h4l6-5v16l-6-5H3zM17 10l5 5m0-5-5 5',
+  sun: 'M6 12a6 6 0 1 0 12 0 6 6 0 1 0-12 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
+  close: 'M5 5l14 14M19 5 5 19',
+  plus: 'M5 12h14M12 5v14',
+  minus: 'M5 12h14',
+  next: 'M9 5l7 7-7 7',
+  prev: 'M15 5l-7 7 7 7',
+  down: 'M5 9l7 7 7-7',
+  up: 'M5 15l7-7 7 7',
+  arrow: 'M3 12h18M14 5l7 7-7 7',
+  forward: 'M3 5l9 7-9 7z M13 5l9 7-9 7z',
+  play: 'M6 4l13 8-13 8z',
+  pause: 'M6 4h3v16H6zM15 4h3v16h-3z',
+  focus: 'M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0M12 1v5m0 12v5M1 12h5m12 0h5M11 12h2',
+  info: 'M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M12 11v6m0-10v.4',
+  flag: 'M5 22V3q4-2 8 0t8 0v11q-4 2-8 0t-8 0',
+  search: 'M2 10a8 8 0 1 0 16 0 8 8 0 1 0-16 0M16 16l6 6',
+  check: 'M4 12l5 5L20 6',
+  water: 'M2 7q3-3 6 0t6 0 7 0M2 12q3-3 6 0t6 0 7 0M2 17q3-3 6 0t6 0 7 0',
+  bell: 'M3 18h18l-3-4V9A6 6 0 006 9v5zM10 21q2 2 4 0M12 3V1',
+  crop: 'M12 22V8M12 10Q5 10 5 4q6 0 7 6zm0 6q-7 0-8-6 7 0 8 6zm0-4q7 0 8-6-7 0-8 6zm0 6q7 0 8-6-7 0-8 6zm0-11q-3-4 0-6 3 2 0 6z',
+  pin: 'M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13M9 9a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
+  calendar: 'M3 5h18v16H3zM3 10h18M7 3v4m10-4v4M8 14h1m5 0h1m-7 3h1',
+}
+export const icon = (name, c = '') =>
+  `<svg aria-hidden="true" viewBox="0 0 24 24" class="ic ${c}" fill="${['play', 'forward', 'pause'].includes(name) ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${shapes[name]}"/></svg>`
+export const logo = `<svg viewBox="0 0 77 60" fill="#e8bc69" aria-hidden="true"><circle cx="44" cy="27" r="21" fill="#e17f40"/><g stroke="#163737" stroke-width="2" stroke-linejoin="round"><path d="M35 36Q48 17 29 3Q49 7 60 34Q48 30 35 36Z" fill="#ffe4a1"/><path d="M30 4Q38 24 30 37L16 34Q28 25 30 4Z"/><path d="M4 31Q27 48 74 29L61 44Q18 53 4 31Z" fill="#ffdd91"/></g><path d="M1 43q13-2 20 1t24 1 28-1q-24 8-44 5zm7 8q20-2 34 0t20 0q-9 6-32 3z"/></svg>`
+export const compass = `<svg viewBox="-50 -60 100 110" fill="none" stroke="currentColor" aria-hidden="true"><circle r="34"/><circle r="30" stroke-dasharray="1.4 3.31" stroke-width="3"/><g>${Array.from({ length: 8 }, (_, i) => `<g transform="rotate(${45 * i}) scale(${i % 2 ? 0.56 : 1})"><path d="M-6 -6L0 -43L6 -6 0 1Z" fill="#f2e1b3"/><path d="M0 -43V1L6 -6Z" fill="${i ? 'currentColor' : '#ad4229'}"/></g>`).join('')}</g><circle r="5" fill="#eedfb7" stroke-width="2"/><text y="-46" text-anchor="middle" font-family="Georgia" font-size="14" font-weight="bold" stroke="none" fill="currentColor">N</text></svg>`
